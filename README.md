@@ -5,7 +5,6 @@ Bài tập lớn OOP – **Phạm Chí Nguyên – MSSV 25120397**
 ## Cấu trúc
 
 ```
-report/    Nội dung báo cáo theo từng phần (Markdown)
 src/       Mã nguồn C++ (part2, part3, part4)
 diagrams/  Sơ đồ lớp Mermaid
 output/    Kết quả console chạy thật
