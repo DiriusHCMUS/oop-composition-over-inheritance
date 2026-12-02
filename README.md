@@ -12,19 +12,23 @@ output/    Kết quả console chạy thật
 
 ## Cách biên dịch và chạy
 
-Chỉ cần `g++`, không cần thư viện ngoài. Ví dụ:
+Chỉ cần `g++` (chuẩn C++14 trở lên), không cần thư viện ngoài.
 
-```
-g++ -std=c++14 src/part2/ex1_robot_cleaner/inheritance.cpp -o ex1_inh
-./ex1_inh
-```
+### Phần 2 – Ví dụ 1: Robot hút bụi
+```powershell
+# Phiên bản Kế thừa
+g++ -std=c++14 -Wall -Wextra src/part2/ex1_robot_cleaner/inheritance.cpp -o ex1_inh.exe
+.\ex1_inh.exe
 
-(Windows PowerShell: `.\ex1_inh.exe`)
+# Phiên bản Hợp thành
+g++ -std=c++14 -Wall -Wextra src/part2/ex1_robot_cleaner/composition.cpp -o ex1_comp.exe
+.\ex1_comp.exe
+```
 
 ## Tiến độ
 
 - [x] Ngày 1 – Phần 1: Khái niệm nền tảng
-- [ ] Ngày 2 – Phần 2: Ví dụ 1 (Robot hút bụi)
+- [x] Ngày 2 – Phần 2: Ví dụ 1 (Robot hút bụi)
 - [ ] Ngày 3 – Phần 2: Ví dụ 2 (Thanh toán), Ví dụ 3 (Xuất báo cáo)
 - [ ] Ngày 4 – Phần 3: phân tích vấn đề, code kế thừa lỗi
 - [ ] Ngày 5 – Phần 3: refactor bằng hợp thành
