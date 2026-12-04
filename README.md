@@ -25,11 +25,33 @@ g++ -std=c++14 -Wall -Wextra src/part2/ex1_robot_cleaner/composition.cpp -o ex1_
 .\ex1_comp.exe
 ```
 
+### Phần 2 – Ví dụ 2: Hệ thống thanh toán
+```powershell
+# Phiên bản Kế thừa
+g++ -std=c++14 -Wall -Wextra src/part2/ex2_payment/inheritance.cpp -o ex2_inh.exe
+.\ex2_inh.exe
+
+# Phiên bản Hợp thành
+g++ -std=c++14 -Wall -Wextra src/part2/ex2_payment/composition.cpp -o ex2_comp.exe
+.\ex2_comp.exe
+```
+
+### Phần 2 – Ví dụ 3: Hệ thống xuất báo cáo
+```powershell
+# Phiên bản Kế thừa
+g++ -std=c++14 -Wall -Wextra src/part2/ex3_report_export/inheritance.cpp -o ex3_inh.exe
+.\ex3_inh.exe
+
+# Phiên bản Hợp thành
+g++ -std=c++14 -Wall -Wextra src/part2/ex3_report_export/composition.cpp -o ex3_comp.exe
+.\ex3_comp.exe
+```
+
 ## Tiến độ
 
 - [x] Ngày 1 – Phần 1: Khái niệm nền tảng
 - [x] Ngày 2 – Phần 2: Ví dụ 1 (Robot hút bụi)
-- [ ] Ngày 3 – Phần 2: Ví dụ 2 (Thanh toán), Ví dụ 3 (Xuất báo cáo)
+- [x] Ngày 3 – Phần 2: Ví dụ 2 (Thanh toán), Ví dụ 3 (Xuất báo cáo)
 - [ ] Ngày 4 – Phần 3: phân tích vấn đề, code kế thừa lỗi
 - [ ] Ngày 5 – Phần 3: refactor bằng hợp thành
 - [ ] Ngày 6 – Phần 4: trade-offs
