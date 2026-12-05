@@ -47,12 +47,19 @@ g++ -std=c++14 -Wall -Wextra src/part2/ex3_report_export/composition.cpp -o ex3_
 .\ex3_comp.exe
 ```
 
+### Phần 3 – Vấn đề thiết kế & Refactoring (Nhân vật game)
+```powershell
+# Trước khi Refactor (Kế thừa có vấn đề + bằng chứng lỗi)
+g++ -std=c++14 -Wall -Wextra src/part3/before_inheritance.cpp -o part3_before.exe
+.\part3_before.exe
+```
+
 ## Tiến độ
 
 - [x] Ngày 1 – Phần 1: Khái niệm nền tảng
 - [x] Ngày 2 – Phần 2: Ví dụ 1 (Robot hút bụi)
 - [x] Ngày 3 – Phần 2: Ví dụ 2 (Thanh toán), Ví dụ 3 (Xuất báo cáo)
-- [ ] Ngày 4 – Phần 3: phân tích vấn đề, code kế thừa lỗi
+- [x] Ngày 4 – Phần 3: phân tích vấn đề, code kế thừa lỗi
 - [ ] Ngày 5 – Phần 3: refactor bằng hợp thành
 - [ ] Ngày 6 – Phần 4: trade-offs
 - [ ] Ngày 7 – Phần 5, tài liệu tham khảo, hoàn thiện
