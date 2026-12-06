@@ -58,6 +58,12 @@ g++ -std=c++14 -Wall -Wextra src/part3/after_composition.cpp -o part3_after.exe
 .\part3_after.exe
 ```
 
+### Phần 4 – Minh họa Trade-offs, IS-A, OCP và DIP
+```powershell
+g++ -std=c++14 -Wall -Wextra src/part4/snippets.cpp -o part4_snippets.exe
+.\part4_snippets.exe
+```
+
 ## Tiến độ
 
 - [x] Ngày 1 – Phần 1: Khái niệm nền tảng
@@ -65,5 +71,5 @@ g++ -std=c++14 -Wall -Wextra src/part3/after_composition.cpp -o part3_after.exe
 - [x] Ngày 3 – Phần 2: Ví dụ 2 (Thanh toán), Ví dụ 3 (Xuất báo cáo)
 - [x] Ngày 4 – Phần 3: phân tích vấn đề, code kế thừa lỗi
 - [x] Ngày 5 – Phần 3: refactor bằng hợp thành
-- [ ] Ngày 6 – Phần 4: trade-offs
+- [x] Ngày 6 – Phần 4: trade-offs
 - [ ] Ngày 7 – Phần 5, tài liệu tham khảo, hoàn thiện
